@@ -1,6 +1,14 @@
-# catapultjs/deploy-action
+<p align="center">
+  <a href="https://catapultjs.com">
+    <img src="https://catapultjs.com/icon-512.png" alt="Catapult logo" width="96" height="96">
+  </a>
+</p>
 
-GitHub Action to run [`@catapultjs/deploy`](https://www.npmjs.com/package/@catapultjs/deploy) inside a workflow.
+<h1 align="center">CatapultJS Deploy Action</h1>
+
+<p align="center">
+  Run <a href="https://www.npmjs.com/package/@catapultjs/deploy"><code>@catapultjs/deploy</code></a> in a GitHub Actions workflow.
+</p>
 
 ## What it does
 
